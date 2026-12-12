@@ -33,13 +33,26 @@ simple example.c, Uart Receiver interrupt.c, lcd.c, lcd.h
  
  
 # PROGRAM:
-
+#include"lcd.h" 
+void ADCExp(); 
+int main(void)
+{
+ReceiverInterrupt(); 
+init_lcd();
+lcd_putstring(LINE1, "RAANA ADC DEMO "); 
+ADCExp();
+while(1)
+{
+}
+}
 
  
+# OUTPUT
+
+<img width="938" height="626" alt="image" src="https://github.com/user-attachments/assets/4ca9d678-f03a-4f5b-aa8d-1141b93474ef" />
+
 # RESULTS
-
-
-
+Thus, an embedded c program to interface ADC with ARM processor was executed and output was verified successfully.
 
 
 
